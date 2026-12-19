@@ -10,6 +10,7 @@ Categorized so things stay clear as more land here.
 
 #### Linux tools
 
+- **[Codex Thread Finder](https://github.com/ra-yavuz/codex-thread-finder)** &nbsp; Terminal picker + local browser. Find a saved Codex thread by title, folder, or chat text and resume it in its original directory. [Project page](https://ra-yavuz.github.io/codex-thread-finder/).
 - **[Codex Voice Check-ins](https://github.com/ra-yavuz/codex-call-me-back)** &nbsp; Codex CLI patch and `$speak` skill for Linux. Ask Codex to call back when the tests finish. It closes voice during the run, checks whether you’re there and lets you ask what failed. [See how it works](https://ra-yavuz.github.io/codex-call-me-back/).
 - **[agent-talks](https://github.com/ra-yavuz/agent-talks)** &nbsp; Local MCP tool + Codex hooks. Connect an orchestrator and worker on the same machine with named channels, clear turn ownership, durable task/report messages, and human-confirmed session recovery. Waiting makes no model requests. Install from source by giving your agent [INSTALL-PROMPT.md](https://github.com/ra-yavuz/agent-talks/blob/main/INSTALL-PROMPT.md).
 
